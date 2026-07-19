@@ -1,0 +1,6 @@
+{
+  "name": "Reroom",
+  "description": "Upload room photos, choose furniture styles, set materials budgets, and instantly receive visual after-renders, product catalogs, items budgets, and local installer bid comparisons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

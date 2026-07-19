@@ -1,0 +1,9 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.reroom.twa",
+    "sha256_cert_fingerprints":
+    ["83:71:47:1B:C7:B3:BA:B6:61:DE:65:95:B8:21:B6:16:D6:E9:CB:DB:DE:53:A5:DE:73:5A:B3:6F:13:4A:33:AB"]
+  }
+}]
